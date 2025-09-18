@@ -1,4 +1,6 @@
 import { Component } from '@angular/core';
+import { race } from 'rxjs';
+import { Heroes } from '../heroes';
 
 @Component({
   selector: 'app-heroes-list',
@@ -6,7 +8,14 @@ import { Component } from '@angular/core';
   templateUrl: './heroeslist.component.html',
 })
 export class HeroeslistComponent {
-heroes:any[]=[
+
+listFilter:string='';
+muestraImg:boolean = true;
+showImage(){
+  this.muestraImg=!this.muestraImg;
+}
+
+heroes:Heroes[]=[
   {
     imagen: "https://dragonball-api.com/characters/goku_normal.webp",
     nombre:"Goku",
@@ -24,15 +33,15 @@ heroes:any[]=[
   {
     imagen: "https://dragonball-api.com/characters/picolo_normal.webp",
     nombre:"Picolo",
-    descripcion:"Prieto",
+    descripcion:"Aura farmer",
     raza:"Namekiano",
     ki:9000
   },
   {
     imagen: "https://dragonball-api.com/characters/Freezer.webp",
     nombre:"Freezer",
-    descripcion:"El metrosexual malvado",
-    raza:"Frieza",
+    descripcion:"Racista",
+    raza:"Demonio del frio",
     ki:9000
   }
 ]
