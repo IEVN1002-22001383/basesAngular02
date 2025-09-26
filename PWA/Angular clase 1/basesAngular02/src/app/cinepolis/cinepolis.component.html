@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--<link rel="stylesheet" href="cinepolis.component.css">-->
+  <title>Document</title>
+</head>
+<body>
+  <header class="text-center">
+    <h1>Cinepolis</h1>
+  </header>
+  <section class="bloques container">
+    <div class="row">
+      <form  class="col">
+        <fieldset class="entradas  container border border-white">
+        <legend id="textPrimerOrden">Entradas</legend>
+
+        <div class="row">
+          <label class="col text-center" id="textSegundoOrden" for="nombre">Nombre</label>
+          <input class="col" type="text" name="nombre" id="nombre" [(ngModel)]="nombre">
+        </div>
+        <div class="row">
+          <label class="col text-center" id="textSegundoOrden" for="cantComp">Cantidad compradores</label>
+          <input class="col" type="text" name="cantComp" id="cantComp" [(ngModel)]="cantComp">
+        </div>
+        <div>
+          <div class="row">
+            <label class="col text-center" id="textSegundoOrden">Tarjeta cineco</label>
+            <div class="col row">
+              <div class="col">
+                <input type="radio" name="opcion" id="Si" value="0.1" [(ngModel)]="opcion"><label id="textSegundoOrden" for="Si">Si</label>
+              </div>
+              <div class="col">
+                <input type="radio" name="opcion" id="No" value="0" [(ngModel)]="opcion"><label id="textSegundoOrden" for="No">No</label>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <label class="col text-center" id="textSegundoOrden" for="cantBol">Cantidad boletas</label>
+          <input class="col" type="text" name="cantBol" id="cantBol" [(ngModel)]="cantBol">
+        </div>
+
+      </fieldset>
+      </form>
+
+    <form class="salidas col">
+      <fieldset class="container border border-white">
+        <legend id="textPrimerOrden">Salidas</legend>
+
+        <label id="textSegundoOrden">Valor a pagar</label><br>
+        <label id="textSegundoOrden">{{cadena}}</label>
+      </fieldset>
+    </form>
+    </div>
+
+
+  </section>
+<form>
+  <fieldset class="acciones container border border-white">
+    <legend id="textPrimerOrden">Acciones</legend>
+    <div class="text-center">
+      <button class="btn btn-primary mt-3" id="procesarBtn" (click)="procesar()">Procesar</button>
+      <button class="btn btn-primary mt-3">Salir</button>
+    </div>
+  </fieldset>
+</form>
+
+
+</body>
+</html>
+

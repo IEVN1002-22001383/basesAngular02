@@ -1,0 +1,56 @@
+h1{
+  font-family: 'Times New Roman', Times, serif;
+  font-style: italic;
+  color: white;
+}
+
+body{
+  background-image: url(./cinepolis_logo.png);
+  background-size: cover;
+  size: 100vh;
+}
+
+#textPrimerOrden{
+  font-family: 'Times New Roman', Times, serif;
+  font-style: italic;
+  color: white;
+}
+
+#textSegundoOrden{
+  font-family: 'Times New Roman', Times, serif;
+  color: white;
+}
+
+.bloques{
+margin-top: 10%;
+}
+
+.entradas{
+  border-width: 2px;
+  border-radius: 2px;
+  padding-right: 50px;
+  padding-bottom: 40px;
+}
+
+.salidas{
+  margin-left: 20vh;
+  border-color: white;
+  padding-left: 50px;
+}
+
+.acciones{
+  width: 20%;
+  margin-top: 10%;
+  height: 120px;
+}
+
+#procesarBtn{
+  margin-right: 20px;
+}
+
+legend{
+  float: none;
+  width: initial;
+  padding: 0 10px;
+}
+
