@@ -7,13 +7,18 @@ import { HeroeslistComponent } from './heroes/heroeslist/heroeslist.component';
 import { FormsModule } from '@angular/forms';
 import { HeroesFilterPipe } from './heroes/heroes-filter.pipe';
 import { OperaBasComponent } from './formularios/opera-bas/opera-bas.component';
+import { CinepolisComponent } from './cinepolis/cinepolis.component';
+import { ResistenciasComponent } from './resistencias/resistencias.component';
+
 
 @NgModule({
   declarations: [
     AppComponent,
     HeroeslistComponent,
     HeroesFilterPipe,
-    OperaBasComponent
+    OperaBasComponent,
+    CinepolisComponent,
+    ResistenciasComponent
   ],
   imports: [
     BrowserModule,

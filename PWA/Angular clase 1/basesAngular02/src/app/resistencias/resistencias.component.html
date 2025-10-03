@@ -1,0 +1,105 @@
+<body>
+  <section>
+    <div class="row">
+      <div class="col row"><!--Primera banda-->
+        <div id="empty" class="col-2 border border-2 border-black">
+
+        </div>
+        <div id="titulo" class="col-8 border border-2 border-black">
+          <p>1ra banda</p>
+        </div>
+      </div>
+
+      <div class="col row"><!--Segunda banda-->
+        <div id="empty" class="col-2 border border-2 border-black">
+
+        </div>
+        <div id="titulo" class="col-8 border border-2 border-black">
+          <p>2da banda</p>
+        </div>
+      </div>
+
+      <div class="col row"><!--Tercera banda-->
+        <div id="empty" class="col-2 border border-2 border-black">
+
+        </div>
+        <div id="titulo" class="col-8 border border-2 border-black">
+          <p>3ra banda (Multiplicación)</p>
+        </div>
+      </div>
+
+    </div>
+                            <!------------------Colores--------------->
+    <div *ngFor="let resistencia of resistencias" class="row"><!--Inicio Row-->
+      <div class="col row"><!--Primera banda-->
+        <div id="empty" class="col-2 align-content-center text-center border border-2 border-black">
+          <input name="primer" value="{{resistencia.valor}}" [(ngModel)]="primerValor" type="radio">
+        </div>
+        <div id="{{resistencia.color}}" class="col-8 border border-2 border-black">
+          <p class="text-white">{{resistencia.valor}}</p>
+        </div>
+      </div>
+
+      <div class="col row"><!--Segunda banda-->
+        <div id="empty" class="col-2 align-content-center text-center border border-2 border-black">
+          <input name="segunda" value="{{resistencia.valor}}" [(ngModel)]="segundoValor" type="radio">
+        </div>
+        <div id="{{resistencia.color}}" class="col-8 border border-2 border-black">
+          <p class="text-white">{{resistencia.valor}}</p>
+        </div>
+      </div>
+
+      <div class="col row"><!--Tercera banda-->
+        <div id="empty" class="col-2 align-content-center text-center border border-2 border-black">
+          <input name="tercera" value="{{resistencia.multiplicador}}" [(ngModel)]="multiplicador" type="radio">
+        </div>
+        <div id="{{resistencia.color}}" class="col-8 border border-2 border-black">
+          <p class="text-white">x{{resistencia.multiplicador}}</p>
+        </div>
+      </div>
+    </div><!--Fin Row-->
+
+  </section>
+
+  <section>
+    <div *ngFor="let toleranciaA of tolerancias" class="row">
+      <div class="col row">
+        <div id="empty" class="col-1 align-content-center text-center border border-2 border-black">
+          <input name="cuarta" value="{{toleranciaA.valor}}" [(ngModel)]="tolerancia" type="radio">
+        </div>
+        <div id="{{toleranciaA.color}}" class="col-4 border border-2 border-black">
+          <p class="text-white">{{toleranciaA.porcentaje}}</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <button class="btn btn-primary mt-3" (click)="ejecutarCalculo()">Calcular</button>
+      </div>
+    </div>
+  </section>
+
+  <table class="table">
+    <tr>
+      <th class="border border-3 border-black" scope="col">Color 1</th>
+      <th class="border border-3 border-black" scope="col">Color 2</th>
+      <th class="border border-3 border-black" scope="col">Color 3</th>
+      <th class="border border-3 border-black" scope="col">Tolerancia</th>
+      <th class="border border-3 border-black" scope="col">Valor</th>
+      <th class="border border-3 border-black" scope="col">Valor Maximo</th>
+      <th class="border border-3 border-black" scope="col">Valor Minimo</th>
+    </tr>
+  <tbody>
+    <tr>
+      <td id="{{primeraBanda}}" class="border border-3 border-black text-white">{{primerValor}}</td>
+      <td id="{{segundaBanda}}" class="border border-3 border-black text-white">{{segundoValor}}</td>
+      <td id="{{terceraBanda}}" class="border border-3 border-black text-white">x{{multiplicador}}</td>
+      <td id="{{toleranciaBanda}}" class="border border-3 border-black text-white">{{tolerancia}}</td>
+      <td class="border border-3 border-black">{{ohms}}</td>
+      <td class="border border-3 border-black">{{ohmsMax}}</td>
+      <td class="border border-3 border-black">{{ohmsMin}}</td>
+    </tr>
+  </tbody>
+</table>
+</body>
